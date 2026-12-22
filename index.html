@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#10251f"><link rel="manifest" href="manifest.webmanifest">
+<title>Paradise Video Studio</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><div class="brand">🌴 Paradise Video Studio</div><span>Simple video editor</span></header>
+<main>
+<section class="toolbar">
+<label class="filebutton">＋ Add video clips<input id="videos" type="file" accept="video/*" multiple></label>
+<label class="filebutton secondary">♫ Add background music<input id="audioFile" type="file" accept="audio/*"></label>
+<button id="export">Export video</button>
+</section>
+<section class="workspace">
+<div class="preview">
+<div class="previewtop"><strong>Preview</strong><select id="ratio"><option value="16:9">Landscape 16:9</option><option value="9:16">Portrait 9:16</option><option value="1:1">Square 1:1</option></select></div>
+<div class="screen" id="screen"><video id="player" controls playsinline></video><div id="titleOverlay"></div><p id="empty">Add a video clip to begin</p></div>
+</div>
+<aside>
+<h2>Text title</h2><input id="titleText" placeholder="Type your video title">
+<p class="hint">Your title appears over the preview.</p>
+<h2>Clip timeline</h2><ol id="clips"></ol>
+<p class="hint">Drag clips to change their order. Select a clip to preview it.</p>
+</aside>
+</section>
+<p id="status" role="status">Your videos stay on your device.</p>
+</main>
+<script src="app.js"></script>
+</body></html>
